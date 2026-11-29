@@ -81,6 +81,13 @@
 
 		}
 
+		.volunteer-photo {
+    width: 100px !important;
+    height: 100px !important;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
 	</style>
 
 </head>
@@ -260,10 +267,11 @@
     <!-- Photo gallery -->
 
     <div style="
-    display: grid;
-    grid-template-columns: repeat(3, 110px);
+    display: flex;
+    flex-wrap: wrap;
     gap: 8px;
-    max-width: 346px;
+    margin-top: 15px;
+    margin-bottom: 20px;
 ">
 
         <img src="images/Botanical_welcome.jpeg"
